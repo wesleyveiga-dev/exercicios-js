@@ -1,22 +1,22 @@
-const listaDeNoticias = ["Mensalao", "Lava Jato", "Rachadinhas", "Laranjas", "Furto do INSS"]
+//Conta de 1 a 5
+for (let i = 1; i <= 5; i++ )
 
-
-for (let i = 0; i < 5; i++ ) {
-    let strinInterpolation = `Noticia ${i} publicada pela InterNews`
-
-    if (i === 2) {
-        console.log("Noticia especial demais " + i)
-    } else {
-        console.log("Noticia " + i + " publicada pela InterNews")
-    }
+//cria a lista de 1 a 5
+{
+console.log("Noticia " + i + " publicada pela InterNews")
+}     
+{console.log("Todas as notícias foram publicadas")
 }
 
-console.log("Todas as notícias foram publicadas")
+console.log("AQUI COMEÇA O DESAFIO")
 
-function addParagraph(message) {
-    const newParagraph = document.createElement('p');
-    newParagraph.innerText = message;
+// Desafio contador até 10
+for (let i = 1; i <= 10; i++ )
 
-    const placeHolder = document.getElementById("placeholder")
-    placeHolder.appendChild(newParagraph)
+//cria a lista de 1 a 10
+{
+console.log("Noticia " + i + " publicada pela InterNews")
+}     
+// Mensagem final
+{console.log("Todas as notícias foram publicadas")
 }
